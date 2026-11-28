@@ -2,6 +2,8 @@
 
 Aplicación académica de transporte compartido para la comunidad de la Universidad Santiago de Cali.
 
+https://carpoolingusc.lovable.app/
+
 ## Qué se puede hacer
 
 - **Conductor:** publicar viajes (origen, destino, fecha, hora, cupos y aporte) y aceptar o rechazar solicitudes con motivo.
