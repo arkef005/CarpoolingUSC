@@ -1,6 +1,6 @@
 # Carpooling USC — Wireframes actualizados
 
-**Versión 3 · Entrega actual de la etapa 2**
+**Versión 3**
 
 Documento de estructura y navegación de bajo detalle, actualizado para reflejar las pantallas existentes. Sustituye los esquemas de la etapa 0 como referencia de la entrega actual. No incorpora pantallas nuevas ni modifica la aplicación.
 
